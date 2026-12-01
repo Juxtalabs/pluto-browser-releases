@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.6/PlutoBrowserSetup.exe",
-  "sha256": "6f482a0c3be7ccc25ce49ccb411c1790b137b3bb79e31a3ef18a639fa616d5e1",
-  "notes": "- fix(mac): the installer window says \"Install Pluto Browser\" and shows the Pluto icon\n- fix(browser): a start page the graphics driver cannot draw restarts once with CPU drawing\n- fix(crash): a crash report's running time stops at the browser's last sign of life, and survives a power cut\n- fix(watermark): a watermark code with no link names Pluto Browser"
+  "version": "1.0.7",
+  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.7/PlutoBrowserSetup.exe",
+  "sha256": "0c6b923d4962def2756f459cd1eb57a9f5e9e2c0c96286fd9ee34ddf740dc3f4",
+  "notes": "- fix(guard): on windows, the virtual machine check no longer blocks real pcs whose firmware text contains \"kvm\" or \"xen\", such as the hp 200 pro g4 all-in-one"
 }
