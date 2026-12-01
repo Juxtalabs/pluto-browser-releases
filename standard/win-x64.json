@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.5/PlutoBrowserSetup.exe",
-  "sha256": "44e93ee375786d96b3aac72dec11553a354d68c0b5af2bb9bb7c11579f1061eb",
-  "notes": "- fix(sidepanel): point the inaproc sidebar at the new curation api"
+  "version": "1.0.6",
+  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.6/PlutoBrowserSetup.exe",
+  "sha256": "6f482a0c3be7ccc25ce49ccb411c1790b137b3bb79e31a3ef18a639fa616d5e1",
+  "notes": "- fix(mac): the installer window says \"Install Pluto Browser\" and shows the Pluto icon\n- fix(browser): a start page the graphics driver cannot draw restarts once with CPU drawing\n- fix(crash): a crash report's running time stops at the browser's last sign of life, and survives a power cut\n- fix(watermark): a watermark code with no link names Pluto Browser"
 }
