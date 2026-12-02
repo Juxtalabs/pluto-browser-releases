@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.6/Pluto-Browser-1.0.6-standard-mac-universal.zip",
-  "sha256": "5d86931eed38610331942429620461c8232061c3db596f89895891cf56ce4617",
-  "notes": "- fix(mac): the installer window says \"Install Pluto Browser\" and shows the Pluto icon\n- fix(browser): a start page the graphics driver cannot draw restarts once with CPU drawing\n- fix(crash): a crash report's running time stops at the browser's last sign of life, and survives a power cut\n- fix(watermark): a watermark code with no link names Pluto Browser"
+  "version": "1.0.7",
+  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.7/Pluto-Browser-1.0.7-standard-mac-universal.zip",
+  "sha256": "b4edcf23eba8a0d3b4df98265c2d75e941d6333db1fffde7f3ea651429d75df4",
+  "notes": "- fix(guard): on windows, the virtual machine check no longer blocks real pcs whose firmware text contains \"kvm\" or \"xen\", such as the hp 200 pro g4 all-in-one\n- fix(mac): the keyboard lock keeps its accessibility permission across updates, so switching it on once is enough"
 }
