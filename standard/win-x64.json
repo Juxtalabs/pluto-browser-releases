@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.7/PlutoBrowserSetup.exe",
-  "sha256": "0c6b923d4962def2756f459cd1eb57a9f5e9e2c0c96286fd9ee34ddf740dc3f4",
-  "notes": "- fix(guard): on windows, the virtual machine check no longer blocks real pcs whose firmware text contains \"kvm\" or \"xen\", such as the hp 200 pro g4 all-in-one"
+  "version": "1.0.8",
+  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.8/PlutoBrowserSetup.exe",
+  "sha256": "d393dfe6dc3a1b0d552f2b906ae011b291ddccdf2cf0f267a77aa8c2c4e015be",
+  "notes": "- fix(guard): the security checks are more accurate and no longer block ordinary pcs and apps by mistake\n- fix(auth): the identity check takes larger photos and says why a photo cannot be used"
 }
