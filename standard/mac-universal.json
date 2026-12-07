@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.7/Pluto-Browser-1.0.7-standard-mac-universal.zip",
-  "sha256": "b4edcf23eba8a0d3b4df98265c2d75e941d6333db1fffde7f3ea651429d75df4",
-  "notes": "- fix(guard): on windows, the virtual machine check no longer blocks real pcs whose firmware text contains \"kvm\" or \"xen\", such as the hp 200 pro g4 all-in-one\n- fix(mac): the keyboard lock keeps its accessibility permission across updates, so switching it on once is enough"
+  "version": "1.0.8",
+  "url": "https://github.com/Juxtalabs/pluto-browser-releases/releases/download/v1.0.8/Pluto-Browser-1.0.8-standard-mac-universal.zip",
+  "sha256": "eb098bd59357b67425f39ae0614fd9f0719bcb83d6f1e3682f2f4b544c047991",
+  "notes": "- fix(guard): the security checks are more accurate and no longer block ordinary pcs and apps by mistake\n- fix(auth): the identity check takes larger photos and says why a photo cannot be used"
 }
